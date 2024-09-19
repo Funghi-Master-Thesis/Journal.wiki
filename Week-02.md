@@ -7,3 +7,5 @@
 * Looking into masking strategies and other tools
    - Blob detection
    - Canny edge
+
+# Friday

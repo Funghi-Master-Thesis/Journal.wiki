@@ -9,3 +9,9 @@
    - Canny edge
 
 # Friday
+* experimented with different filtering methods for edge detection for petridishes
+   - canny edge detection 
+   - kirsch_filter
+* testing masking stradegies for extracting petri dishes
+* first sucsessfull masking of petridishes
+* start of project planning (missing deadlines) for current version. 

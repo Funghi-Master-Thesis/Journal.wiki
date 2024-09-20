@@ -14,5 +14,7 @@
    - kirsch_filter
 * testing masking stradegies for extracting petri dishes
 * first sucsessfull masking of petridishes
+
+* combine dynamic petridish regonization with edgedetection and masking for more dynamic sizing. 
    - Manual adjustment of radius reduction in order to remove potential bias from petridish containers. Needs adjusting.
 * start of project planning (missing deadlines) for current version. 

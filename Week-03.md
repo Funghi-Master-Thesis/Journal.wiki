@@ -1,8 +1,8 @@
 # Thursday
 
-- Working on initial timetable of task and stuff
+- Working on initial timetable and scheduling of project tasks
 
-- preprocessing masked images for training
+- Preprocessing Masked images for training
    - Completed mask of dataset IBT25235
 
 - Fine tuning of preprocessing state

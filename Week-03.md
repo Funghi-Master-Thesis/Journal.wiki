@@ -7,4 +7,3 @@
 
 - Fine tuning of preprocessing state
 
-- watched nostalgia videos of "spilmestermartin"

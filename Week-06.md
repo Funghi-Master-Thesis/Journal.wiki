@@ -1,16 +1,13 @@
 # Wedensday
 
-- Preparing images for dataset compotision. 
-- Improving masking filter to automatically and corretley mask all images.
-- Beginnig looking into transformers and different models. (vit,resNet...)
-- Looking into use of gpu from hpc and access to the resoeurces. 
+# thursday
 
-# Friday
-- processed data ito the correct dataset format. 
-- preliminary model testing form examples. 
-- individual petridish identification and cutout. 
-   - histogram analysis for better throshold values. 
-- sucessfull access and login to ubuntu virtual machine.
+# sunday
+- added optimal thesholding for image masking as well as scaling factor for differnt sizes of images. 
+- fixed masking issues where mask was placed incorrectley.
+   - fiex by taking the mask form the first image, and copying the mask to all images in the dataset to get the correct mask for all images.
+
+
  
 
 
